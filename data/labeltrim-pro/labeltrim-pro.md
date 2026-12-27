@@ -1,6 +1,6 @@
 ## Overview
 
-LabelTrim Pro is a browser-local PDF shipping label cropper built for Etsy, eBay, Poshmark, Vinted, and Shopify sellers using 4x6 thermal printers (such as Rollo, MUNBYN, or Zebra). It crops mixed 8.5x11 Letter and A4 carrier PDFs down to crisp 4x6 labels directly in browser memory with zero file uploads, automatically skips packing slips, and generates 4x6 SKU-sorted pick lists.
+LabelTrim Pro is a browser-local PDF shipping label cropper built for Etsy, eBay, Poshmark, Vinted, and Shopify sellers using 4x6 thermal printers (such as Rollo, MUNBYN, or Zebra). It crops mixed 8.5x11 Letter and A4 carrier PDFs down to 4x6 labels directly in browser memory with zero file uploads, automatically skips packing slips, and generates 4x6 SKU-sorted pick lists.
 
 Independent local PDF tool; not affiliated with Etsy, eBay, Poshmark, Vinted, Shopify, Rollo, or MUNBYN.
 
