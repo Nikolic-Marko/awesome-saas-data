@@ -1,0 +1,11 @@
+name: "VeloSign"
+description: "iPhone app that fills and signs PDFs on the device, scans paper signatures, detects form fields and adds a SHA-256 certificate of completion."
+source_url: "https://velosign.pages.dev/"
+category: "PDF Tools"
+tags:
+  - "freemium"
+  - "mobile"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/velosign.pages.dev.ico"
+markdown: "## Overview\n\nVeloSign is an iPhone app for filling and signing PDFs on the device. Signatures can be drawn, typed or scanned from paper. It detects form fields, keeps reusable autofill profiles, moves files to and from a computer over the local Wi-Fi network and adds a SHA-256 certificate of completion. The site says documents are not uploaded to a cloud, and no account is needed.\n\n## Pricing\n\nFreemium. Free download with in-app subscriptions and purchases through the App Store.\n\n## Links\n\n- Website: <https://velosign.pages.dev/>\n- App Store: <https://apps.apple.com/us/app/velosign-fill-sign-pdf/id6846526528>\n"
+updated_at: "2026-12-28 12:05"
