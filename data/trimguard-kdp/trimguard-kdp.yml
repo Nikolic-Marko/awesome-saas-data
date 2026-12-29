@@ -1,0 +1,11 @@
+name: "TrimGuard KDP"
+description: "Browser-local Amazon KDP paperback PDF preflight checker and lossless bleed/gutter auto-fixer with zero file uploads. Full-book scan and first 5 repaired pages are free."
+source_url: "https://trimguard.deepfundai.com/"
+category: "PDF Tools"
+tags:
+  - "freemium"
+  - "free-tier"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/trimguard.deepfundai.com.ico"
+markdown: "## Overview\n\nTrimGuard KDP checks Amazon KDP paperback interior PDFs across 16 US trim sizes for bleed, inside gutter, mirror margin, and Live Element issues, then rebuilds a repaired vector PDF inside browser memory with zero file uploads.\n\nIndependent prepress utility; not affiliated with Amazon KDP. Final approval remains with Amazon Print Previewer.\n\n## Pricing\n\n- Free: full-book preflight scan plus the first 5 repaired pages with no signup\n- Paid one-time passes: $9.90 (3 books) or $29 (unlimited books), backed by a 14-day refund policy\n\n## Links\n\n- Website: <https://trimguard.deepfundai.com/>\n- Technical Guide: <https://gist.github.com/lsustc/b07835f3faa53a47fa5d67112c8592b4>\n\n© 2026 DeepFundAI · Original Work. All rights reserved.\n"
+updated_at: "2026-12-29 01:32"
