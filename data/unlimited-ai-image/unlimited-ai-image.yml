@@ -1,0 +1,10 @@
+name: "Unlimited AI Image"
+description: "Browser-based AI image generator with several image models, an editor, background remover, upscaler and image translator. One watermarked image a day is free without sign-up; monthly plans start at $99."
+source_url: "https://unlimitedaiimage.com/"
+category: "AI Design Tools"
+tags:
+  - "freemium"
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/unlimitedaiimage.com.ico"
+markdown: "## Overview\n\nUnlimited AI Image is a browser-based image generator that puts several image models, such as Seedream, FLUX and Ideogram, in one workspace. It also has an image editor, a background remover, a 2x upscaler and a translator for text in product images.\n\n## Pricing\n\nFreemium. One watermarked test image a day is free without sign-up. Solo is $99 a month for 1,500 images. Team is $149 a month without a monthly quota, with a fair-use limit of 1,000 images a day.\n\n## Links\n\n- Website: <https://unlimitedaiimage.com/>\n- Pricing: <https://unlimitedaiimage.com/pricing>\n"
+updated_at: "2026-12-29 08:12"
