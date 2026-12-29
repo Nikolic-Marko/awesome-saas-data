@@ -1,0 +1,11 @@
+name: "Certware"
+description: "Link inspection certificates to equipment and components, track expiry dates and share PDF records with auditors and suppliers."
+source_url: "https://certware.com/"
+category: "Document Management"
+tags:
+  - "saas"
+  - "compliance"
+  - "pdf"
+icon_url: "https://icons.duckduckgo.com/ip3/certware.com.ico"
+markdown: "## Overview\n\nCertware is a web-based platform for managing certificates. Teams build a product library, link assemblies and components, attach certificates to each item and track expiry dates. Suppliers, auditors and customers can be invited, inspections can be scheduled, and certificates can be exported as PDF files.\n\n## Pricing\n\nPaid, with a free trial. Basic is 299 DKK a month, Pro 599 DKK and Enterprise 1,499 DKK.\n\n## Links\n\n- Website: <https://certware.com/>\n- Pricing: <https://certware.com/pricing>\n"
+updated_at: "2026-12-29 08:13"
