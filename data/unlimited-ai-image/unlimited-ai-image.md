@@ -1,11 +1,12 @@
 ## Overview
 
-Unlimited AI Image is a browser-based AI image generation workspace with no mandatory sign-up required to start generating. It focuses on high-volume batch campaign visuals, clean typography/poster drafts, and flexible aspect ratios from one unified canvas.
+Unlimited AI Image is a browser-based image generator that puts several image models, such as Seedream, FLUX and Ideogram, in one workspace. It also has an image editor, a background remover, a 2x upscaler and a translator for text in product images.
 
 ## Pricing
 
-Freemium. Free browser access to try generating with no sign-up, plus flat monthly plans for unlimited high-volume generation.
+Freemium. One watermarked test image a day is free without sign-up. Solo is $99 a month for 1,500 images. Team is $149 a month without a monthly quota, with a fair-use limit of 1,000 images a day.
 
 ## Links
 
 - Website: <https://unlimitedaiimage.com/>
+- Pricing: <https://unlimitedaiimage.com/pricing>
