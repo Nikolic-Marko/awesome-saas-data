@@ -1,0 +1,7 @@
+name: "PostRoute"
+description: "PostRoute lets teams review and approve posts prepared by AI assistants for X, LinkedIn and Bluesky. Its MCP server and REST API provide per-account publication receipts."
+source_url: "https://postroute.app/"
+category: "Social Media Tools"
+tags: ["paid", "api", "mcp", "automation"]
+icon_url: "https://postroute.app/favicon.ico"
+markdown: "## Overview\n\nPostRoute lets an AI assistant prepare a post for X, LinkedIn or Bluesky over MCP or REST. Approval is on by default. Review the destination, text and any X charge before publishing, then check the receipt for each account.\n\n## Pricing\n\nThe 14-day trial starts when the first social account connects. The Builder plan costs $19 per month when billed monthly. X usage has separate charges.\n\n## Links\n\n- Website: <https://postroute.app/>\n- Connection guide: <https://postroute.app/docs>\n- Simulated approval flow: <https://postroute.app/sandbox>\n"
