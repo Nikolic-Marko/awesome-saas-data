@@ -1,6 +1,6 @@
 ## Overview
 
-PostRoute lets an AI assistant prepare a post for X, LinkedIn or Bluesky over MCP or REST. Approval is on by default. Review the destination, text and any X charge before publishing, then check the receipt for each account.
+PostRoute lets an AI assistant prepare a post for X, a personal LinkedIn profile or Bluesky over MCP or REST. Approval is on by default and can be switched off per account. Review the destination, text and any X charge before publishing, then check the receipt for each account.
 
 ## Pricing
 
